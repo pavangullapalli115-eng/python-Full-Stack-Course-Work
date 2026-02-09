@@ -1,0 +1,35 @@
+names = ['satya', 'pavan', 'abhi', 'nandan', 'barath']
+
+# Simple loops
+for i in names:
+    print(i)
+
+for i in range(1, len(names) + 1):
+    print(i, names[i - 1])
+
+for index, value in enumerate(names):
+    print(f"{index}. {value}")
+
+i = 0
+while i < len(names):
+    print(f"{i + 1}. {names[i]}")
+    i += 1
+
+# Student input section
+n = int(input("Enter the number of students: "))
+
+names, gpas = [], []
+
+for i in range(n):
+    print(f"----------- Student-{i + 1} ----------")
+    name = input("Enter the name: ")
+    gpa = float(input("Enter the GPA: "))
+
+    names.append(name)
+    gpas.append(gpa)
+
+# Print formatted table
+print(f'{"Name".ljust(15)}{"GPA".ljust(5)}')
+print('-' * 20)
+for i in range(len(names)):
+    print(f'{names[i].ljust(15)}{str(gpas[i]).ljust(5)}')
